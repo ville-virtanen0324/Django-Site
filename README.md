@@ -1,18 +1,17 @@
 <h1 align="center">Django Base Site</h1>
 <p align="center">
-  <a href="https://github.com/epicserve/django-base-site/actions/workflows/ci.yml">
-    <img src="https://github.com/epicserve/django-base-site/actions/workflows/ci.yml/badge.svg?branch=main&event=push" alt="CI">
+  <a href="https://github.com/ville-virtanen0324/Django-Site/actions/workflows/ci.yml">
+    <img src="https://github.com/ville-virtanen0324/Django-Site/actions/workflows/ci.yml/badge.svg?branch=main&event=push" alt="CI">
   </a>
   <a href="https://django-base-site.readthedocs.io/en/latest/?badge=latest">
     <img src="https://readthedocs.org/projects/django-base-site/badge/?version=latest" alt="Documentation Status">
   </a>
-  <a href="https://github.com/epicserve/django-base-site/blob/main/LICENSE.md">
-    <img src="https://img.shields.io/github/license/epicserve/django-base-site.svg" alt="license">
+  <a href="https://github.com/ville-virtanen0324/Django-Site/blob/main/LICENSE.md">
   </a>
 </p>
 
 **Documentation**: [django-base-site.readthedocs.org](http://django-base-site.readthedocs.org/)  
-**Source Code**: [github.com/epicserve/django-base-site](https://github.com/epicserve/django-base-site/)
+**Source Code**: [github.com/ville-virtanen0324/Django-Site](https://github.com/ville-virtanen0324/Django-Sitee/)
 
 ---
 
@@ -79,8 +78,8 @@ features.
 ### 📝 Documentation
 
 The Django Base Site uses [MkDocs](https://www.mkdocs.org/) for documentation. You can copy the
-[config file](https://github.com/epicserve/django-base-site/blob/main/config/mkdocs.yml) and the
-[docs](https://github.com/epicserve/django-base-site/tree/main/docs) directory to help jumpstart the documentation for
+[config file](https://github.com/ville-virtanen0324/Django-Site/blob/main/config/mkdocs.yml) and the
+[docs](https://github.com/ville-virtanen0324/Django-Site/tree/main/docs) directory to help jumpstart the documentation for
 your new project. The following are MkDocs plugins being used:
 
 * [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) - Beautify MkDocs theme
@@ -102,7 +101,7 @@ used for common project commands.
 Copy and paste the following into your terminal to run the install script:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/epicserve/django-base-site/main/scripts/start_new_project)
+bash <(curl -s https://raw.githubusercontent.com/ville-virtanen0324/Django-Site/main/scripts/start_new_project)
 ```
 
 Running the script mostly does the same thing as manual method. The exception is that the install script has
@@ -114,7 +113,7 @@ because Vite is running in dev mode which takes a few seconds to take effect.
 Example output:
 
     $ cd ~/Sites
-    $ bash <(curl -s https://raw.githubusercontent.com/epicserve/django-base-site/main/scripts/start_new_project)
+    $ bash <(curl -s https://raw.githubusercontent.com/ville-virtanen0324/Django-Site/main/scripts/start_new_project)
     
     What is the project name slug [example]?
     What directory do you want your project in [/Users/brento/Sites/example]?
@@ -127,7 +126,7 @@ Example output:
 
 ### Manual Installation
 
-    $ curl -LOk https://github.com/epicserve/django-base-site/archive/main.zip && unzip main
+    $ curl -LOk https://github.com/ville-virtanen0324/Django-Site/archive/main.zip && unzip main
     $ mv django-base-site-main example
     $ cd example
     $ export SECRET_KEY=$(python -c "import random; print(''.join(random.SystemRandom().choice('abcdefghijklmnopqrstuvwxyz0123456789%^&*(-_=+)') for i in range(50)))")
@@ -164,16 +163,15 @@ test                         # Run the Django test runner without coverage
 ## Deploying to Production
 
 The Django base site is designed to be production ready because it comes with a production
-ready [multi-stage Dockerfile](https://github.com/epicserve/django-base-site/blob/main/config/docker/Dockerfile.web).
-You can also read a [blog post](https://epicserve.com/django/2022/12/30/using-flyio-with-the-django-base-site.html)
+ready [multi-stage Dockerfile](https://github.com/ville-virtanen0324/Django-Site/blob/main/config/docker/Dockerfile.web).
 about using it with fly.io. If you want to blog about using the Django Base Site with other PaaS providers, please let
 me know, and I can link to the post here.
 
 ## Contribute
 
-1. Look for an open [issue](https://github.com/epicserve/django-base-site/issues) or create new issue to get a dialog
+1. Look for an open [issue](https://github.com/ville-virtanen0324/Django-Site/issues) or create new issue to get a dialog
    going about the new feature or bug that you've discovered.
-2. Fork the [repository](https://github.com/epicserve/django-base-site) on GitHub to start making your changes to the
+2. Fork the [repository](https://github.com/ville-virtanen0324/Django-Site) on GitHub to start making your changes to the
    main branch (or branch off of it).
 4. Make a pull request.
 
